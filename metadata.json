@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "kb"
+            }
+        ],
+        "Category": "",
+        "Description": "goldenhour",
+        "Id": "goldenhour",
+        "License": "GPLv2+",
+        "Name": "goldenhour",
+        "Version": "0.01",
+        "Website": ""
+    }
+}
